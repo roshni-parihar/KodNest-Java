@@ -20,5 +20,6 @@ public class StringInput {
         float height = sc.nextFloat();
         System.out.println("Your height is:" + height);
 
+        sc.close();
     }
 }
